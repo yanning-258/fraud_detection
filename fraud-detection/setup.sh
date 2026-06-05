@@ -16,6 +16,6 @@ pip install --upgrade pip
 pip install -r requirements.txt
 
 echo "✅ Environment setup complete!"
-echo "📊 To activate: source venv/bin/activate"
+echo "📊 To activate: source .venv/bin/activate"
 echo "▶️  To run: python lesson_code.py"
 echo "🧪 To test: pytest test_lesson.py -v"
